@@ -102721,6 +102721,19 @@
                 <langSet xml:lang="en"><tig><term/></tig></langSet>
             </termEntry>
             <termEntry id="Cáñamo">
+                <langSet xml:lang="en"><tig><term/></tig></langSet>
+            </termEntry>
+            <termEntry id="Cáñamo">
+                <langSet xml:lang="en"><tig><term/></tig></langSet>
+            </termEntry>
+            <termEntry id="Cáñamo">
+                <langSet xml:lang="en"><tig><term/></tig></langSet>
+            </termEntry>
+            <termEntry id="Cáñamo" weblate-flags="terminology">
+                <langSet xml:lang="en"><tig><term/></tig></langSet>
+            </termEntry>
+            <termEntry id="Cáñamo" weblate-flags="terminology">
+                <note from="translator">Commonly known as "Arpillera" in Spanish, it is a handmade fabric. In México, the best way to use it in MX is "Cáñamo" since nobody knows it as "Arpillera". Cáñamo is  a local material which can be found in many parts of the country</note>
                 <langSet xml:lang="en"><tig><term></term></tig></langSet>
             </termEntry>
         </body>

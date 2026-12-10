@@ -549,6 +549,7 @@
     "Tooltip_Animal_NoShear": "Requires a shears.",
     "Tooltip_Animal_TooHeavy": "Animal is too heavy to be picked up.",
     "Tooltip_Animal_NoKnifeButcher": "Need a Knife.",
+    "Tooltip_Animal_OptionalBucketButcher": "Blood may be collected into a bucket.",
     "Tooltip_food_SheepMilk": "Sheep",
     "Tooltip_food_CowMilk": "Cow",
     "Tooltip_food_AnimalMilk": "Animal",

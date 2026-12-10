@@ -483,6 +483,7 @@
     "ContextMenu_Sleeping": "Sleeping",
     "ContextMenu_PainNoSleep": "Experiencing too much pain to sleep.",
     "ContextMenu_PanicNoSleep": "Too panicked to sleep.",
+    "ContextMenu_SmellNoSleep": "It smells too bad to sleep.",
     "ContextMenu_NoSleepTooEarly": "Can't get back to sleep.<br>Try again later.",
     "ContextMenu_NoSleepEngineRunning": "Can't sleep while the<br>engine is running.",
     "ContextMenu_NoOptionSleeping": "Can't do this action while sleeping.",
@@ -880,5 +881,10 @@
     "ContextMenu_HealthPlus10": "Health +10",
     "ContextMenu_HealthMinus10": "Health -10",
     "ContextMenu_WaterPlus10": "Water +10",
-    "ContextMenu_WaterMinus10": "Water -10"
+    "ContextMenu_WaterMinus10": "Water -10",
+    "ContextMenu_Climb_Ladder": "Climb Ladder",
+    "ContextMenu_Climb_Down_Ladder": "Climb Down Ladder",
+    "ContextMenu_Force": "Force",
+    "ContextMenu_Force_cannotBeForced": "Cannot be Forced",
+    "ContextMenu_Force_isBarricaded": "Is Barricaded"
 }

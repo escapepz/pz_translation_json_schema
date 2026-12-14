@@ -886,5 +886,8 @@
     "ContextMenu_Climb_Down_Ladder": "Climb Down Ladder",
     "ContextMenu_Force": "Force",
     "ContextMenu_Force_cannotBeForced": "Cannot be Forced",
-    "ContextMenu_Force_isBarricaded": "Is Barricaded"
+    "ContextMenu_Force_isBarricaded": "Is Barricaded",
+    "ContextMenu_Unplug": "Unplug",
+    "ContextMenu_PlugIn": "Plug In",
+    "ContextMenu_Unplugged": "(Unplugged)"
 }

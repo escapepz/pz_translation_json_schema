@@ -533,6 +533,7 @@
     "Tooltip_Recipe_Advanced_Mechanics": "Knowledge of performance vehicle models, and repairs.",
     "Tooltip_Recipe_Herbalist": "Knowledge of finding medicinal herbs and crafting medicines and poultices from them.",
     "Tooltip_Recipe_Generator": "Knowledge of operating generators.",
+    "Tooltip_Recipe_Nutritionist": "Knowledge of the nutritional values of any food.",
     "Tooltip_Chum": "Chum can be added to water to attract fish.<br>Chum Base does not attract fish on its own.<br>Add some fish bait to increase the strength of the chum.",
     "Tooltip_IsFishingLure": "Can be used as fishing lure.",
     "Tooltip_NeedChumForAddToFishingNet": "Can use only chum as bait in a fishing net.",
